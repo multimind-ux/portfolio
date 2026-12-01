@@ -36,7 +36,7 @@ If you use VS Code, the "Live Server" extension works too.
    - Build Command: leave empty
    - Output Directory: leave empty
 4. Click **Deploy**. No environment variables or build commands are needed.
-5. After deployment, replace the two OG placeholders in `index.html` with your real deployment URL and image URL.
+5. The OG tags in `index.html` already point to the GitHub Pages URL and the SVG social preview. If you move the site to another domain or replace the preview image, update `og:url` and `og:image` there.
 
 ## Deploy to GitHub Pages
 
@@ -47,7 +47,7 @@ If you use VS Code, the "Live Server" extension works too.
    - Branch: `main` (or your default branch), folder: **/(root)**
 4. Save. Your site will be live at `https://YOUR_USERNAME.github.io/YOUR_REPO/`.
 5. All asset paths are relative, so the site works in a repository subpath.
-6. Replace the two OG placeholders in `index.html` with that full URL and an absolute image URL.
+6. If you use a custom domain or a different repo path, update `og:url` and `og:image` in `index.html` to match.
 
 ## TODO checklist
 
@@ -86,8 +86,8 @@ Every placeholder is deliberately marked with `TODO`. Clicking a TODO chip on th
 
 ### In `index.html`
 
-- [ ] `og:url` — full absolute URL of the deployed site
-- [ ] `og:image` — full absolute URL to your social preview image
+- [x] `og:url` — set to `https://multimind-ux.github.io/portfolio/`
+- [x] `og:image` — set to the absolute URL of `assets/og-image.svg`
 
 ### In `assets/`
 
