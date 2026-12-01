@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0E0A1F">
+
+  <title>Abdulfatai Abdulbasit — Backend developer in training</title>
+  <meta name="description" content="Portfolio of Abdulfatai Abdulbasit (Phibrain / Multimind), a 400-level Educational Technology student learning backend development and API security in Ilorin, Nigeria.">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / social sharing. TODO: replace the url and image values below. -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Abdulfatai Abdulbasit — Backend developer in training">
+  <meta property="og:description" content="Backend development, API security and educational technology. Projects, skills and research by Abdulfatai Abdulbasit.">
+  <meta property="og:url" content="TODO: replace with the deployed site URL">
+  <meta property="og:image" content="TODO: replace with the absolute URL to assets/og-image.png">
+  <meta property="og:site_name" content="Abdulfatai Abdulbasit">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Abdulfatai Abdulbasit",
+    "alternateName": ["Phibrain", "Multimind"],
+    "jobTitle": "Backend developer in training",
+    "description": "400-level student of Computer Science and Education at the University of Ilorin, focused on backend development and API security.",
+    "knowsAbout": ["Python", "FastAPI", "REST APIs", "API security", "Educational technology", "Linux"],
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "University of Ilorin" },
+      { "@type": "CollegeOrUniversity", "name": "University of the People" }
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ilorin",
+      "addressCountry": "NG"
+    }
+  }
+  </script>
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand__mark" aria-hidden="true">AA</span>
+        <span id="brand-text" class="brand__text"></span>
+      </a>
+
+      <button id="nav-toggle" class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        <span class="sr-only">Toggle navigation menu</span>
+        <span class="hamburger" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+
+      <ul id="nav-menu" class="nav__menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#fyp">Final year project</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#writing">Writing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="section section--hero" id="hero" aria-labelledby="hero-heading">
+      <div class="container hero__grid">
+        <div id="hero-content" class="hero__content"></div>
+        <div class="hero__visual" aria-hidden="true">
+          <div class="orb">
+            <span class="orb__ring orb__ring--one"></span>
+            <span class="orb__ring orb__ring--two"></span>
+            <span class="orb__core"></span>
+          </div>
+          <p class="hero__visual-label">Python · FastAPI · Security</p>
+        </div>
+      </div>
+      <div class="container scroll-cue" aria-hidden="true"><span></span>Scroll down</div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">01 / About</p>
+          <h2 id="about-heading">Who I am</h2>
+        </header>
+        <div id="about-content" class="prose reveal"></div>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">02 / Skills</p>
+          <h2 id="skills-heading">What I work with</h2>
+        </header>
+        <div id="skills-groups" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">03 / Projects</p>
+          <h2 id="projects-heading">Things I have built</h2>
+        </header>
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="fyp" aria-labelledby="fyp-heading">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">04 / Final year project</p>
+          <h2 id="fyp-heading">API Authentication and Authorization Security</h2>
+        </header>
+        <div id="fyp-content" class="fyp-card glass reveal"></div>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">05 / Experience</p>
+          <h2 id="experience-heading">Where I have worked</h2>
+        </header>
+        <ol id="timeline" class="timeline"></ol>
+      </div>
+    </section>
+
+    <section class="section" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">06 / Education</p>
+          <h2 id="education-heading">What I study</h2>
+        </header>
+        <div id="education-list" class="education-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="writing" aria-labelledby="writing-heading">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">07 / Writing</p>
+          <h2 id="writing-heading">Mystery stories</h2>
+        </header>
+        <div id="writing-content" class="writing-card glass reveal"></div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">08 / Contact</p>
+          <h2 id="contact-heading">Get in touch</h2>
+        </header>
+        <div class="contact-grid">
+          <div class="reveal">
+            <div id="contact-intro" class="prose"></div>
+            <ul id="contact-links" class="contact-links"></ul>
+          </div>
+          <form id="contact-form" class="contact-form glass reveal">
+            <p class="contact-form__note">This form opens your email app. It does not send anything from this site.</p>
+            <div class="field">
+              <label for="field-name">Your name</label>
+              <input id="field-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="field-email">Your email</label>
+              <input id="field-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="field-message">Message</label>
+              <textarea id="field-message" name="message" rows="5" required></textarea>
+            </div>
+            <button class="btn btn--primary" type="submit">Open in email app</button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+            <p class="contact-form__todo">TODO: set the recipient address in <code>SITE_DATA.contact.mailtoRecipient</code> in script.js.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <p id="footer-note"></p>
+      <a href="#top" class="footer__top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div id="todo-notice" class="todo-notice" role="status" aria-live="polite" hidden></div>
+
+  <noscript>
+    <div class="container noscript-note">
+      This site builds its content with JavaScript. Abdulfatai Abdulbasit is a backend developer in training
+      studying Educational Technology at the University of Ilorin. Please enable JavaScript to see the full portfolio.
+    </div>
+  </noscript>
+</body>
+</html>

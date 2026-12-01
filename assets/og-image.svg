@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Abdulfatai Abdulbasit portfolio social preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E0A1F"/>
+      <stop offset="1" stop-color="#1A1333"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.15" r="0.6">
+      <stop offset="0" stop-color="#3B1D8F" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#3B1D8F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <circle cx="985" cy="200" r="150" fill="none" stroke="#B79CFF" stroke-opacity="0.35"/>
+  <circle cx="985" cy="200" r="95" fill="none" stroke="#B79CFF" stroke-opacity="0.25" stroke-dasharray="8 12"/>
+  <text x="90" y="120" font-family="monospace" font-size="26" letter-spacing="6" fill="#B79CFF">PORTFOLIO / ILORIN, NG</text>
+  <text x="90" y="280" font-family="sans-serif" font-size="76" font-weight="700" fill="#EDE9FF">Abdulfatai</text>
+  <text x="90" y="365" font-family="sans-serif" font-size="76" font-weight="700" fill="#EDE9FF">Abdulbasit</text>
+  <text x="90" y="450" font-family="monospace" font-size="30" fill="#B79CFF">Backend development · API security · EdTech</text>
+  <text x="90" y="565" font-family="monospace" font-size="22" fill="#C0B6E6">Phibrain / Multimind</text>
+</svg>
