@@ -2,6 +2,13 @@
 
 A static, mobile-first portfolio built with plain HTML, CSS and JavaScript. No framework, no build step, no backend. Everything you would normally edit lives in one place: the `SITE_DATA` object at the **top of `script.js`**.
 
+## Live site
+
+- **Vercel:** <https://portfolio-multimind.vercel.app/>
+- **GitHub Pages:** <https://multimind-ux.github.io/portfolio/>
+
+The Vercel project is `multimind/portfolio`. It is not currently connected to the GitHub repo, so redeploy after changes with `npx vercel deploy --prod` or connect the repo in the Vercel dashboard.
+
 ## Files
 
 - `index.html` — page structure, SEO tags, Open Graph tags, Person JSON-LD
@@ -36,7 +43,15 @@ If you use VS Code, the "Live Server" extension works too.
    - Build Command: leave empty
    - Output Directory: leave empty
 4. Click **Deploy**. No environment variables or build commands are needed.
-5. The OG tags in `index.html` already point to the GitHub Pages URL and the SVG social preview. If you move the site to another domain or replace the preview image, update `og:url` and `og:image` there.
+
+**Deploy from the terminal instead:**
+
+```bash
+cd portfolio
+npx vercel deploy --prod
+```
+
+The site is already deployed at <https://portfolio-multimind.vercel.app/>. The OG tags in `index.html` currently point to the GitHub Pages URL and the SVG social preview; update them if Vercel becomes the canonical domain or if you replace the preview image.
 
 ## Deploy to GitHub Pages
 
